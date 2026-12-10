@@ -1,0 +1,4 @@
+خطوات النشر (من الهاتف):
+1) افتح ملف config.js وضع رابط مشروع Supabase والمفتاح العام (anon) مكان YOUR-... ثم احفظه.
+2) ارفع محتويات هذا المجلد كما هي إلى Cloudflare Pages (Direct Upload).
+3) في Supabase شغّل ملف database-setup.sql في SQL Editor مرة واحدة.
